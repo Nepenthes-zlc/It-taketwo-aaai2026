@@ -1,0 +1,23 @@
+# LaTeX build outputs
+build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Local MiKTeX state
+.miktex/
+
+# Local/debug files
+debug.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
